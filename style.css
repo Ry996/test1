@@ -1,0 +1,23 @@
+/* 自定义样式：增加一点空间 */
+#studentsList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.student-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 250px;
+}
+
+.student-card ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.student-card ul li {
+    margin: 5px 0;
+}
